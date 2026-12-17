@@ -1,0 +1,31 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f5f6f0;color:#172f2d;font:16px/1.5 system-ui,sans-serif}
+header,main{width:min(1120px,92%);margin:auto}
+header,footer,header strong,.heading,nav,#samples{display:flex;align-items:center;gap:10px}
+header,.heading{justify-content:space-between}
+header{padding:22px 0;border-bottom:1px solid #d5ddd5}
+strong{font-size:22px;letter-spacing:-1px}
+svg,small,#score{color:#146958}
+h1{font:normal clamp(36px,5vw,60px)/1.1 Georgia;letter-spacing:-.045em;margin:42px 0 8px}
+p,nav,summary{color:#526460;margin:0}
+nav,#samples{flex-wrap:wrap;font-size:14px}
+nav{margin:26px 0 18px}
+button,summary{cursor:pointer}
+button{background:white;font:600 14px system-ui;color:inherit;border:1px solid #ced9d2;padding:8px 14px;border-radius:24px}
+button:hover,button[aria-pressed=true]{background:#dbefe6;border-color:#398471}
+.layout{display:grid;grid-template-columns:1fr 1.1fr;gap:22px;align-items:start}
+form,section{background:white;border-radius:18px;border:1px solid #dbe2da;padding:clamp(18px,3vw,30px)}
+label,h2{font-size:17px;font-weight:650;margin:0}
+textarea{display:block;width:100%;resize:vertical;border:1px solid #ccd7d2;border-radius:9px;font:15px/1.6 system-ui;color:inherit;background:#fcfdfa;padding:12px;margin:9px 0 20px}
+:focus-visible{outline:3px solid #55ad98;outline-offset:2px}
+summary,.note,article p,#score{font-size:14px}
+footer{margin-top:24px}
+.primary,.primary:hover{background:#105c4e;color:white;padding:13px 22px}
+article{border-top:1px solid #e2e8e4;padding:18px 0 0;margin-top:18px;overflow-wrap:anywhere}
+h3{font-size:16px;margin:8px 0 4px}
+em{font:650 12px system-ui;padding:4px 10px;border-radius:12px;background:#fff0cd;color:#80520b}
+.Supported{background:#dbf5e6;color:#106346}
+.Contradicted{background:#ffe4df;color:#9d3229}
+blockquote{margin:10px 0 0;background:#f4f6f4;border-left:3px solid #91b0a6;padding:9px 12px;font:16px/1.45 Georgia}
+.note{margin:24px 0 40px}
+@media(max-width:760px){.layout{grid-template-columns:1fr}h1{margin-top:28px}nav,#samples{gap:6px}button{padding:7px 10px}}

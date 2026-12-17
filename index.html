@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClaimLens · Answer review</title>
+<link rel="stylesheet" href="style.css">
+<header><strong><svg width="30" height="30" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="3"><circle cx="13" cy="13" r="10"/><path d="M20 20L30 30M8 13l4 4 6-8"/></svg>ClaimLens</strong><small>● &nbsp; Runs locally</small></header>
+<main>
+<h1>Is the answer grounded?</h1>
+<p>Compare each claim with the source. Review the evidence behind each verdict.</p>
+<nav aria-label="Examples">Try an example <span id="samples"></span></nav>
+<div class="layout">
+<form>
+<label for="source">Reference document</label>
+<textarea id="source" rows="6" required placeholder="Paste the policy here"></textarea>
+<label for="answer">AI answer</label>
+<textarea id="answer" rows="5" required placeholder="Paste the response here"></textarea>
+<details><summary>Required facts · optional</summary>
+<textarea id="required" aria-label="Required facts" rows="3" placeholder="Copy one required statement per line from the reference"></textarea></details>
+<footer><button class="primary">Check claims &nbsp; →</button><button type="button" id="clear">Clear</button></footer>
+</form>
+<section aria-live="polite"><div class="heading"><h2>Claim review</h2><b id="score"></b></div>
+<div id="report"></div></section>
+</div>
+<p class="note">Rule-based comparison for short English statements. Unverified claims may be true. Check paraphrases and conditions manually.</p>
+</main>
+<script src="checker.js"></script>
+<script src="examples.js"></script>
+<script src="app.js"></script>
+</html>
