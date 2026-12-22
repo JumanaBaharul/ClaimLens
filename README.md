@@ -2,7 +2,19 @@
 
 Check an AI support answer against a policy, one claim at a time. The app runs offline. It sends no text to a server and needs no API key or package installation.
 
+[**Open the live demo**](https://jumanabaharul.github.io/ClaimLens/) · [Run the tests](checker.test.js)
+
+![ClaimLens comparing a support reply with a policy and explaining three verdicts](docs/claim-review.png)
+
 ## Try it
+
+Choose **Mixed** and select **Check claims**. The example shows how the checker handles three different kinds of evidence.
+
+| Reply | Evidence | Verdict |
+| --- | --- | --- |
+| Returns are permitted within 30 days. | The policy allows returns within 30 days. | Supported |
+| Express shipping costs $8. | The stated price is $12. | Contradicted |
+| We offer free pickup. | The policy has no pickup terms. | Unverified |
 
 Open **index.html** in a modern browser. Choose an example or paste a reference and an answer, then select **Check claims**. For a coverage check, copy each required statement from the source onto its own line under **Required facts**.
 
